@@ -33,6 +33,12 @@ elseif system.is_laptop then
 		position = "0x0",
 		scale = 1.0,
 	})
+	-- fix electron app fullscreen
+	hl.config({
+		render = {
+			cm_auto_hdr = 0,
+		},
+	})
 end
 
 -- tv
